@@ -37,7 +37,7 @@ https://discord.gg/PxRHvCJfPd
 
 ## تحميل البوت
 
-[![Download](https://img.shields.io/badge/Download-Admin_Bot-7B2CF5?style=for-the-badge&logo=github)](https://github.com/the-vortexstudio/admin-bot/raw/refs/heads/main/admin-bot%20%3B%20By%20vortex%20studio.zip)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/raw/refs/heads/main/admin-bot%20%20%3B%20By%20vortex%20studio.zip)
 
 ## الحقوق
 جميع الحقوق محفوظه لـ **vortex studio** .
