@@ -35,5 +35,9 @@
 لأي مشكلة أو استفسار أو مساعدة، تفضل بدخول سيرفر الدعم الفني:
 https://discord.gg/PxRHvCJfPd
 
+## تحميل البوت
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge&logo=github)](./admin-bot%20%3B%20By%20vortex%20studio.zip)
+
 ## الحقوق
 جميع الحقوق محفوظه لـ **vortex studio** .
