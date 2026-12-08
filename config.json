@@ -1,0 +1,7 @@
+{
+  "token": "YOUR_BOT_TOKEN_HERE",
+  "clientId": "YOUR_BOT_CLIENT_ID_HERE",
+  "color": "#D4AF37",
+  "voiceChannelId": "0",
+  "logChannelId": "0"
+}
