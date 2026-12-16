@@ -35,8 +35,14 @@
 لأي مشكلة أو استفسار أو مساعدة، تفضل بدخول سيرفر الدعم الفني:
 https://discord.gg/PxRHvCJfPd
 
-## تحميل البوت
+## معلومات
 
+[![GitHub All Releases](https://img.shields.io/github/downloads/the-vortexstudio/admin-bot/total?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/releases)
+[![GitHub Stars](https://img.shields.io/github/stars/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/issues)
+[![GitHub License](https://img.shields.io/github/license/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/blob/main/LICENSE)
 [![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/raw/refs/heads/main/admin-bot%20%20%3B%20By%20vortex%20studio.zip)
 
 ## الحقوق
