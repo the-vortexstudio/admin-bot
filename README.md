@@ -1,47 +1,88 @@
-# Admin Bot Pack
+Admin Bot Pack
 
-بوت إدارة لسيرفرات دسكورد منظم بمجلدات `commands` و `events` مع دخول صوتي تلقائي عبر `config.json`.
+بوت إدارة متكامل لسيرفرات Discord، منظم باستخدام مجلدات commands وevents، مع إمكانية الانضمام تلقائيًا إلى روم صوتي وإعادة الاتصال عند انقطاع الاتصال، وذلك من خلال ملف الإعدادات config.json.
 
-## المميزات
-- `/highadmin` — قائمة الإدارة العليا (حظر، فك حظر، رسالة خاصة) للإداريين (`Administrator`) فقط.
-- `/warn` — تحذير عضو وحفظه (يتطلب صلاحية `Moderate Members` / `Timeout Members`).
-- دخول تلقائي لروم صوتي مع إعادة اتصال عند الانقطاع.
-- سجل اختياري لعمليات الحظر والتحذير في روم تحدده.
+✨ المميزات
+/highadmin — قائمة أدوات الإدارة العليا، وتتضمن:
+حظر الأعضاء (Ban).
+فك الحظر (Unban).
+إرسال رسائل خاصة (DM).
+تتطلب صلاحية Administrator.
+/warn — تحذير الأعضاء وحفظ التحذيرات، ويتطلب صلاحية Moderate Members.
+🎧 الانضمام تلقائيًا إلى الروم الصوتي المحدد في الإعدادات.
+🔄 إعادة الاتصال بالروم الصوتي تلقائيًا عند انقطاع الاتصال.
+📋 نظام تسجيل اختياري لعمليات الحظر والتحذير في روم تحدده.
+⚙️ طريقة التشغيل
+ثبّت Node.js 18 أو أحدث.
+افتح مجلد المشروع ونفّذ الأمر التالي:
+bash
+npm install
 
-## التشغيل
-1. ثبّت **Node.js** بنسخة 18 أو أحدث.
-2. من داخل مجلد المشروع نفّذ: `npm install`
-3. عدّل ملف `config.json`:
-    - `token`: توكن البوت من Developer Portal.
-    - `clientId`: آيدي التطبيق (Application ID).
-    - `color`: لون الـ Embed.
-    - `voiceChannelId`: آيدي الروم الصوتي، أو `0` لتعطيل الدخول الصوتي.
-    - `logChannelId`: آيدي روم السجل، أو `0` لتعطيله.
-4. شغّل البوت: `npm start`
+افتح ملف config.json وعدّل الإعدادات التالية:
+token: توكن البوت من Discord Developer Portal.
+clientId: معرّف التطبيق (Application ID).
+color: لون رسائل Embed.
+voiceChannelId: معرّف الروم الصوتي، أو 0 لتعطيل ميزة الدخول الصوتي.
+logChannelId: معرّف روم السجلات، أو 0 لتعطيل نظام التسجيل.
+شغّل البوت باستخدام الأمر:
+bash
+npm start
 
-يمكنك بدل ذلك استخدام متغيرات البيئة: `DISCORD_TOKEN`، `CLIENT_ID`، `EMBED_COLOR`، `VOICE_CHANNEL_ID`، و `LOG_CHANNEL_ID`.
 
-> **تنبيه:** لا تشارك التوكن مع أحد ولا ترفعه على GitHub.
+ملاحظة: يمكنك استخدام متغيرات البيئة بدلًا من وضع الإعدادات مباشرة في config.json:
 
-## دعوة البوت
-في **Developer Portal > OAuth2 > URL Generator** اختر:
-- **Scopes:** `bot` و `applications.commands`
-- **Bot Permissions:** `Ban Members`، `Moderate Members`، `View Channels`، `Connect`
+DISCORD_TOKEN
+CLIENT_ID
+EMBED_COLOR
+VOICE_CHANNEL_ID
+LOG_CHANNEL_ID
+⚠️ تنبيه أمني: لا تشارك توكن البوت مع أي شخص، ولا ترفعه إلى GitHub أو تضعه في ملفات عامة.
+🤖 دعوة البوت إلى السيرفر
 
-ثم ارفع رتبة البوت فوق الرتب التي تريد إدارتها.
+من خلال Discord Developer Portal > OAuth2 > URL Generator، اختر الصلاحيات التالية:
 
-لا يحتاج البوت لأي **Privileged Intent**.
+Scopes:
 
-## الدعم الفني
-لأي مشكلة أو استفسار أو مساعدة، تفضل بدخول سيرفر الدعم الفني:
+bot
+applications.commands
+
+Bot Permissions:
+
+Ban Members
+Moderate Members
+View Channels
+Connect
+Send Messages
+Embed Links
+
+بعد دعوة البوت، تأكد من رفع رتبته فوق الرتب التي تريد منه إدارتها.
+
+Privileged Gateway Intents: لا يحتاج البوت إلى أي Privileged Gateway Intents وفقًا للميزات المذكورة.
+
+🛠️ الدعم الفني
+
+للحصول على الدعم الفني أو الإبلاغ عن مشكلة أو الاستفسار عن المشروع، يمكنك الانضمام إلى سيرفر الدعم الفني:
+
 https://discord.gg/PxRHvCJfPd
 
-## معلومات
-[![GitHub Repo Size](https://img.shields.io/github/repo-size/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/commits/main)
-[![GitHub Top Language](https://img.shields.io/github/languages/top/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot)
-[![GitHub Stars](https://img.shields.io/github/stars/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/issues)
+📊 معلومات المشروع
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/raw/refs/heads/main/admin-bot%20%20%3B%20By%20vortex%20studio.zip)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![GitHub Last Commit](https://img.shields.io/github/last-commit/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![GitHub Top Language](https://img.shields.io/github/languages/top/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![GitHub Stars](https://img.shields.io/github/stars/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![GitHub Forks](https://img.shields.io/github/forks/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![GitHub Issues](https://img.shields.io/github/issues/the-vortexstudio/admin-bot?style=for-the-badge)
+
+![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge)
+
+© الحقوق
+
+جميع الحقوق محفوظة لـ VORTEX STUDIO.
+
+يُرجى الحفاظ على حقوق المطور عند استخدام المشروع أو إعادة نشره.
