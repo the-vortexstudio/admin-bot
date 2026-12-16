@@ -45,6 +45,5 @@ https://discord.gg/PxRHvCJfPd
 [![GitHub Issues](https://img.shields.io/github/issues/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/issues)
 
 [![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-ADMIN_BOT-7B2CF5?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/raw/refs/heads/main/admin-bot%20%20%3B%20By%20vortex%20studio.zip)
-
 ## الحقوق
 جميع الحقوق محفوظة لـ **VORTEX STUDIO**.
