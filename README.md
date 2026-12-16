@@ -38,7 +38,7 @@ https://discord.gg/PxRHvCJfPd
 
 ## معلومات
 [![GitHub Repo Size](https://img.shields.io/github/repo-size/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/commits/main)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/the-vortexstudio/admin-bot?style=for-the-badge)](https://github.com/the-vortexstudio/admin-bot/commits/main)
 [![GitHub Top Language](https://img.shields.io/github/languages/top/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot)
 [![GitHub Stars](https://img.shields.io/github/stars/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/the-vortexstudio/admin-bot?style=for-the-vortexstudio/admin-bot/network/members)
